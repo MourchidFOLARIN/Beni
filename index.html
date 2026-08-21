@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Formulaire d'inscription en ligne aux cours de vacances BeniForm. Réservez votre place pour une formation de qualité.">
+  <title>Beni - Inscription aux Cours de Vacances</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="logo-text">
+          <span class="brand-title">Ben<span>i</span></span>
+          <span class="brand-subtitle">Cours de Vacances</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#accueil" class="nav-link active"><i class="fa-solid fa-house"></i> Accueil</a>
+        <a href="#programme" class="nav-link"><i class="fa-solid fa-book-open"></i> Programmes</a>
+        <a href="#inscription" class="nav-link"><i class="fa-solid fa-pen-to-square"></i> S'inscrire</a>
+        <a href="#avantages" class="nav-link"><i class="fa-solid fa-star"></i> Avantages</a>
+        <a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="open-admin-btn" class="btn btn-outline-sm" title="Espace Administrateur / Liste des Inscrits">
+          <i class="fa-solid fa-user-shield"></i> <span class="hide-mobile">Mes Inscriptions</span>
+          <span id="badge-count" class="badge-count">0</span>
+        </button>
+        <a href="#inscription" class="btn btn-primary btn-sm">S'inscrire Maintenant</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="accueil">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="badge hero-badge"><i class="fa-solid fa-rocket"></i> Session Spéciale Vacances</span>
+        <h1 class="hero-title">Préparez Votre Avenir avec les <span>Cours de Vacances</span> Beni</h1>
+        <p class="hero-description">
+          Offrez à vos enfants ou préparez vous-même une rentrée scolaire et académique réussie. Formations intensives
+          en Informatique, Langues, Sciences, Codage et Soutien Scolaire encadrées par des formateurs passionnés.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Pratique & Suivi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Modules d'Élite</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Attestation</span>
+            <span class="stat-label">Remise en fin de session</span>
+          </div>
+        </div>
+
+        <div class="hero-cta-buttons">
+          <a href="#inscription" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-paper-plane"></i> Remplir le Formulaire
+          </a>
+          <a href="#programme" class="btn btn-secondary btn-lg">
+            <i class="fa-solid fa-list-check"></i> Découvrir les Cours
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Gallery / Visual Showcase featuring project images -->
+      <div class="hero-gallery">
+        <div class="gallery-card card-primary">
+          <img src="beni1.jpg" alt="BeniForm Formation" class="gallery-img" id="hero-img-1"
+            onerror="this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80'">
+          <div class="gallery-overlay">
+            <span class="overlay-tag"><i class="fa-solid fa-certificate"></i> Certification</span>
+            <h4>Formation d'Excellence</h4>
+          </div>
+        </div>
+        <div class="gallery-card card-secondary">
+          <img src="images/cours-vacances.jpg" alt="Cours de vacances BeniForm" class="gallery-img" id="hero-img-2"
+            onerror="this.src='https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80'">
+          <div class="gallery-overlay">
+            <span class="overlay-tag"><i class="fa-solid fa-users"></i> Ambiance Conviviale</span>
+            <h4>Apprentissage Interactif</h4>
+          </div>
+        </div>
+        <div class="floating-badge">
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <strong>Inscriptions Faciles</strong>
+            <small>Validation instantanée</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs & Courses Section -->
+  <section class="section courses-section" id="programme">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-subtitle">Catalogues de Formation</span>
+        <h2 class="section-title">Choisissez vos <span>Modules de Vacances</span></h2>
+        <p class="section-desc">Des programmes variés adaptés à tous les niveaux (Primaire, Secondaire, Éléves &
+          Étudiants).</p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs" id="category-tabs">
+        <button class="tab-btn active" data-category="all">Tous les Cours</button>
+        <button class="tab-btn" data-category="informatique">Informatique & Tech</button>
+        <button class="tab-btn" data-category="langues">Langues Étrangères</button>
+        <button class="tab-btn" data-category="soutien">Soutien Scolaire</button>
+        <button class="tab-btn" data-category="creatif">Design & Créativité</button>
+      </div>
+
+      <!-- Courses Grid -->
+      <div class="courses-grid" id="courses-grid">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Form Section -->
+  <section class="section registration-section" id="inscription">
+    <div class="container">
+      <div class="registration-wrapper">
+
+        <!-- Sidebar Promo / Poster Card -->
+        <div class="registration-sidebar">
+          <div class="sidebar-image-box">
+            <img src="images/beni1.jpg" alt="Affiche Cours de Vacances" class="sidebar-img"
+              onerror="this.src='beni1.jpg'">
+            <div class="sidebar-badge">
+              <i class="fa-solid fa-calendar-days"></i> Début: Lundi Prochain
+            </div>
+          </div>
+          <div class="sidebar-content">
+            <h3><i class="fa-solid fa-circle-info"></i> Informations Utiles</h3>
+            <ul class="info-list">
+              <li><i class="fa-solid fa-clock"></i> <strong>Durée :</strong> 4 à 6 semaines intensives</li>
+              <li><i class="fa-solid fa-location-dot"></i> <strong>Lieu :</strong> Centre BeniForm / En Ligne</li>
+              <li><i class="fa-solid fa-users"></i> <strong>Effectif :</strong> Max 15 élèves par classe</li>
+              <li><i class="fa-solid fa-file-invoice-dollar"></i> <strong>Frais :</strong> Paiement échelonné possible
+              </li>
+            </ul>
+
+            <div class="contact-mini-box">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <small>Besoin d'aide ?</small>
+                <strong>+243 970 000 000</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Multi-Step Registration Form Container -->
+        <div class="registration-form-card">
+          <div class="form-header">
+            <h2>Formulaire d'Inscription <span>Beni</span></h2>
+            <p>Veuillez remplir correctement les informations ci-dessous pour valider l'inscription.</p>
+
+            <!-- Progress Steps Indicator -->
+            <div class="step-progress">
+              <div class="progress-bar-fill" id="progress-bar-fill"></div>
+              <div class="step-item active" data-step="1">
+                <span class="step-num">1</span>
+                <span class="step-title">Élève</span>
+              </div>
+              <div class="step-item" data-step="2">
+                <span class="step-num">2</span>
+                <span class="step-title">Cours</span>
+              </div>
+              <div class="step-item" data-step="3">
+                <span class="step-num">3</span>
+                <span class="step-title">Tuteur</span>
+              </div>
+              <div class="step-item" data-step="4">
+                <span class="step-num">4</span>
+                <span class="step-title">Confirmation</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="student-registration-form" class="main-form" novalidate>
+
+            <!-- Step 1: Student Information -->
+            <div class="form-step active" id="step-1">
+              <h3 class="step-heading"><i class="fa-solid fa-user-graduate"></i> Identité de l'Élève / Apprenant</h3>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="nom">Nom <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="nom" name="nom" placeholder="Ex: KABANGA" required>
+                  </div>
+                  <span class="error-msg" id="err-nom">Le nom est obligatoire</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="postnom">Post-nom / Prénom <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="postnom" name="postnom" placeholder="Ex: Joël" required>
+                  </div>
+                  <span class="error-msg" id="err-postnom">Le prénom est obligatoire</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sexe">Sexe <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-venus-mars"></i>
+                    <select id="sexe" name="sexe" required>
+                      <option value="">-- Sélectionner --</option>
+                      <option value="Masculin">Masculin (M)</option>
+                      <option value="Féminin">Féminin (F)</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="err-sexe">Veuillez choisir le sexe</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="date-naissance">Date de Naissance <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="date" id="date-naissance" name="dateNaissance" required>
+                  </div>
+                  <span class="error-msg" id="err-date-naissance">Veuillez sélectionner la date</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="niveau">Niveau d'Étude Actuel <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-school"></i>
+                    <select id="niveau" name="niveau" required>
+                      <option value="">-- Choisir le niveau --</option>
+                      <option value="Primaire">Primaire (5e - 6e Primaire)</option>
+                      <option value="7e-8e EB">7ème & 8ème Éd. de Base</option>
+                      <option value="Humanités">Humanités (1ère - 4ème Humanités)</option>
+                      <option value="Étudiant / Diplômé">Étudiant / Diplômé</option>
+                      <option value="Autre">Autre / Adulte</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="err-niveau">Sélectionnez le niveau</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="telephone-eleve">Téléphone / WhatsApp Élève</label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <input type="tel" id="telephone-eleve" name="telephoneEleve" placeholder="Ex: +243 970 000 000">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <span></span> <!-- Empty space for flex layout -->
+                <button type="button" class="btn btn-primary next-step-btn" data-next="2">
+                  Suivant : Choix des Cours <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Course Selection & Schedules -->
+            <div class="form-step" id="step-2">
+              <h3 class="step-heading"><i class="fa-solid fa-book-bookmark"></i> Choix des Cours & Horaires</h3>
+
+              <div class="form-group">
+                <label>Sélectionnez un ou plusieurs cours de vacances : <span class="required">*</span></label>
+                <div class="courses-checkbox-grid" id="courses-checkbox-grid">
+                  <!-- Dynamically generated course checkboxes -->
+                </div>
+                <span class="error-msg" id="err-courses">Veuillez choisir au moins un cours</span>
+              </div>
+
+              <div class="form-grid margin-top-20">
+                <div class="form-group">
+                  <label for="horaire">Tranche Horaire Souhaitée <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-regular fa-clock"></i>
+                    <select id="horaire" name="horaire" required>
+                      <option value="">-- Choisir la tranche horaire --</option>
+                      <option value="Matin (08h00 - 11h30)">Matin (08h00 - 11h30)</option>
+                      <option value="Après-Midi (13h30 - 16h30)">Après-Midi (13h30 - 16h30)</option>
+                      <option value="Soir Intensif (17h00 - 19h00)">Soir Intensif (17h00 - 19h00)</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="err-horaire">Choisissez une tranche horaire</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="mode-cours">Mode d'Apprentissage <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-laptop-house"></i>
+                    <select id="mode-cours" name="modeCours" required>
+                      <option value="Présentiel au Centre">Présentiel au Centre BeniForm</option>
+                      <option value="En Ligne (Virtual Class)">En Ligne (Classe Virtuelle)</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Price Estimator Summary Box -->
+              <div class="price-summary-box">
+                <div class="price-details">
+                  <span>Frais d'inscription de base : <strong id="base-fee-display">10 $</strong></span>
+                  <span>Cours sélectionnés (<span id="selected-courses-count">0</span>) : <strong
+                      id="courses-fee-display">0 $</strong></span>
+                </div>
+                <div class="total-price">
+                  <span>Total Estimé :</span>
+                  <span class="total-amount" id="total-amount-display">10 $</span>
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <button type="button" class="btn btn-secondary prev-step-btn" data-prev="1">
+                  <i class="fa-solid fa-arrow-left"></i> Précédent
+                </button>
+                <button type="button" class="btn btn-primary next-step-btn" data-next="3">
+                  Suivant : Tuteur / Contact <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Parent / Guardian Info & Address -->
+            <div class="form-step" id="step-3">
+              <h3 class="step-heading"><i class="fa-solid fa-people-roof"></i> Coordonnées du Tuteur ou Parent</h3>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="nom-tuteur">Nom Complet du Tuteur / Parent <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <input type="text" id="nom-tuteur" name="nomTuteur" placeholder="Ex: M. Jean-Paul KABANGA" required>
+                  </div>
+                  <span class="error-msg" id="err-nom-tuteur">Le nom du tuteur est obligatoire</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="telephone-tuteur">Téléphone du Tuteur <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" id="telephone-tuteur" name="telephoneTuteur" placeholder="Ex: +243 990 000 000"
+                      required>
+                  </div>
+                  <span class="error-msg" id="err-telephone-tuteur">Téléphone du tuteur requis</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email-tuteur">Email de Contact</label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email-tuteur" name="emailTuteur" placeholder="exemple@gmail.com">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="adresse">Quartier & Commune de Résidence <span class="required">*</span></label>
+                  <div class="input-icon-wrapper">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <input type="text" id="adresse" name="adresse" placeholder="Ex: Q. Malepe, Commune de Beu" required>
+                  </div>
+                  <span class="error-msg" id="err-adresse">L'adresse de résidence est requise</span>
+                </div>
+              </div>
+
+              <div class="form-group margin-top-15">
+                <label for="remarques">Remarques ou Besoins Particuliers</label>
+                <textarea id="remarques" name="remarques" rows="3"
+                  placeholder="Informations complémentaires (ex: soutien particulier en calcul, niveau débutant absolu...)"></textarea>
+              </div>
+
+              <div class="form-buttons">
+                <button type="button" class="btn btn-secondary prev-step-btn" data-prev="2">
+                  <i class="fa-solid fa-arrow-left"></i> Précédent
+                </button>
+                <button type="button" class="btn btn-primary next-step-btn" data-next="4">
+                  Vérifier l'Inscription <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 4: Summary & Submission -->
+            <div class="form-step" id="step-4">
+              <h3 class="step-heading"><i class="fa-solid fa-clipboard-check"></i> Récapitulatif et Validation</h3>
+              <p class="summary-intro">Veuillez relire attentivement vos informations avant de soumettre le formulaire.
+              </p>
+
+              <div class="summary-card" id="summary-card-content">
+                <!-- Injected via JavaScript based on form values -->
+              </div>
+
+              <div class="terms-checkbox">
+                <label class="custom-checkbox">
+                  <input type="checkbox" id="accept-terms" required>
+                  <span class="checkmark"></span>
+                  <span>Je certifie l'exactitude des informations fournies et j'accepte les règlements intérieurs de
+                    BeniForm.</span>
+                </label>
+                <span class="error-msg" id="err-terms">Vous devez accepter les conditions pour continuer</span>
+              </div>
+
+              <div class="form-buttons">
+                <button type="button" class="btn btn-secondary prev-step-btn" data-prev="3">
+                  <i class="fa-solid fa-arrow-left"></i> Modifier
+                </button>
+                <button type="submit" class="btn btn-success btn-lg" id="submit-form-btn">
+                  <i class="fa-solid fa-check-circle"></i> Valider & Télécharger la Fiche
+                </button>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="section features-section" id="avantages">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-subtitle">Pourquoi Choisir BeniForm ?</span>
+        <h2 class="section-title">Les <span>Atouts Majeurs</span> de nos Cours de Vacances</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3>Encadreurs Qualifiés</h3>
+          <p>Professeurs et formateurs expérimentés dédiés au suivi personnalisé de chaque élève.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Pratique à 80%</h3>
+          <p>Accès aux ordinateurs et matériels pédagogiques pour un apprentissage concret et moderne.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Brevet & Attestation</h3>
+          <p>Remise officielle d'une attestation de participation valorisante pour le parcours de l'élève.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-shield-cat"></i></div>
+          <h3>Cadre Sécurisé & Sain</h3>
+          <p>Un environnement stimulant, propre et propice à l'épanouissement intellectuel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-col brand-col">
+        <div class="logo-text">
+          <span class="brand-title">Beni<span>Form</span></span>
+          <span class="brand-subtitle">Formations & Cours de Vacances</span>
+        </div>
+        <p class="footer-desc">
+          BeniForm accompagne les jeunes et élèves pendant les vacances scolaires en renforçant leurs compétences
+          techniques, scientifiques et linguistiques.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Liens Rapides</h4>
+        <ul>
+          <li><a href="#accueil"><i class="fa-solid fa-chevron-right"></i> Accueil</a></li>
+          <li><a href="#programme"><i class="fa-solid fa-chevron-right"></i> Programme des cours</a></li>
+          <li><a href="#inscription"><i class="fa-solid fa-chevron-right"></i> Formulaire d'inscription</a></li>
+          <li><a href="#avantages"><i class="fa-solid fa-chevron-right"></i> Pourquoi nous choisir</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nos Formations</h4>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Informatique & Bureautique</li>
+          <li><i class="fa-solid fa-check"></i> Anglais Parlé & Écrit</li>
+          <li><i class="fa-solid fa-check"></i> Initiation au Codage / Robotique</li>
+          <li><i class="fa-solid fa-check"></i> Remise à niveau Math-Physique</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacts & Adresse</h4>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-location-dot"></i> Ville de Beni, Nord-Kivu, RDC</li>
+          <li><i class="fa-solid fa-phone"></i> +243 970 000 000 / +243 810 000 000</li>
+          <li><i class="fa-solid fa-envelope"></i> contact@beniform.cd</li>
+          <li><i class="fa-solid fa-clock"></i> Lun - Sam : 08h00 - 17h00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-container">
+        <p>&copy; 2026 <strong>BeniForm</strong>. Tous droits réservés.</p>
+        <div class="bottom-links">
+          <a href="#">Règlement Intérieur</a>
+          <a href="#">Politique de Confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Submission Success Modal / Printable Receipt Card -->
+  <div class="modal-backdrop" id="receipt-modal">
+    <div class="modal-card modal-lg">
+      <button class="modal-close" id="close-receipt-modal">&times;</button>
+
+      <div class="printable-receipt" id="printable-receipt-area">
+        <div class="receipt-header">
+          <div class="receipt-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <h2>Beni<span>Form</span></h2>
+              <small>Fiche d'Inscription - Cours de Vacances</small>
+            </div>
+          </div>
+          <div class="receipt-code">
+            <span class="code-label">N° FICHE</span>
+            <strong id="receipt-id">BF-2026-0001</strong>
+            <small id="receipt-date">21/08/2026</small>
+          </div>
+        </div>
+
+        <div class="receipt-body">
+          <div class="receipt-status-banner">
+            <i class="fa-solid fa-circle-check"></i> INSCRIPTION ENREGISTRÉE AVEC SUCCÈS !
+          </div>
+
+          <div class="receipt-section">
+            <h4><i class="fa-solid fa-user"></i> Informations de l'Élève</h4>
+            <div class="receipt-grid">
+              <div><strong>Nom complet :</strong> <span id="r-nom-complet">---</span></div>
+              <div><strong>Sexe :</strong> <span id="r-sexe">---</span></div>
+              <div><strong>Date Naissance :</strong> <span id="r-date-naissance">---</span></div>
+              <div><strong>Niveau d'Étude :</strong> <span id="r-niveau">---</span></div>
+              <div><strong>Téléphone Élève :</strong> <span id="r-tel-eleve">---</span></div>
+            </div>
+          </div>
+
+          <div class="receipt-section">
+            <h4><i class="fa-solid fa-book"></i> Cours & Tranche Horaire</h4>
+            <div class="receipt-grid">
+              <div><strong>Cours Inscrits :</strong> <span id="r-cours-list">---</span></div>
+              <div><strong>Horaire :</strong> <span id="r-horaire">---</span></div>
+              <div><strong>Mode :</strong> <span id="r-mode">---</span></div>
+            </div>
+          </div>
+
+          <div class="receipt-section">
+            <h4><i class="fa-solid fa-people-roof"></i> Parent / Tuteur & Résidence</h4>
+            <div class="receipt-grid">
+              <div><strong>Nom Tuteur :</strong> <span id="r-tuteur-nom">---</span></div>
+              <div><strong>Tél Tuteur :</strong> <span id="r-tuteur-tel">---</span></div>
+              <div><strong>Adresse :</strong> <span id="r-adresse">---</span></div>
+            </div>
+          </div>
+
+          <div class="receipt-fee-box">
+            <span>Montant Total des Frais :</span>
+            <strong id="r-total-fee">10 $</strong>
+          </div>
+
+          <div class="receipt-instructions">
+            <p><i class="fa-solid fa-circle-info"></i> <strong>Note importante :</strong> Veuillez présenter cette fiche
+              au secrétariat de BeniForm ou transmettre le numéro de fiche lors de la confirmation du paiement.</p>
+          </div>
+        </div>
+
+        <div class="receipt-footer">
+          <div>
+            <p><strong>Secrétariat BeniForm</strong></p>
+            <p>Signature & Cachet</p>
+          </div>
+          <div>
+            <p><strong>Signature Tuteur / Élève</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions no-print">
+        <button class="btn btn-primary" onclick="window.print()">
+          <i class="fa-solid fa-print"></i> Imprimer / Enregistrer en PDF
+        </button>
+        <button class="btn btn-secondary" id="close-receipt-btn">
+          Fermer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Submissions Drawer -->
+  <div class="drawer-backdrop" id="admin-drawer">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-database"></i> Registre des Inscriptions</h3>
+        <button class="drawer-close" id="close-admin-drawer">&times;</button>
+      </div>
+
+      <div class="drawer-toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-search"></i>
+          <input type="text" id="admin-search-input" placeholder="Rechercher par nom, téléphone...">
+        </div>
+        <button class="btn btn-outline-sm" id="export-csv-btn">
+          <i class="fa-solid fa-file-csv"></i> Exporter CSV
+        </button>
+      </div>
+
+      <div class="admin-table-wrapper">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>N° Fiche</th>
+              <th>Élève</th>
+              <th>Niveau</th>
+              <th>Cours Selectionnés</th>
+              <th>Tuteur & Tél</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-submissions-list">
+            <!-- Injected via JavaScript -->
+          </tbody>
+        </table>
+        <div id="no-submissions-msg" class="empty-state">
+          <i class="fa-solid fa-folder-open"></i>
+          <p>Aucune inscription enregistrée pour le moment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Course Detail Modal -->
+  <div class="modal-backdrop" id="course-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-course-modal">&times;</button>
+      <div id="course-modal-content">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification System -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- JavaScript Scripts -->
+  <script src="js/courses.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
